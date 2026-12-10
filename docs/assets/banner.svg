@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <title>amusic — nhạc Lossless ngay trong Terminal</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B6CFF"/>
+      <stop offset=".34" stop-color="#3DDCFF"/>
+      <stop offset=".68" stop-color="#FF8A3D"/>
+      <stop offset="1" stop-color="#FA2D48"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#5B6CFF"/>
+      <stop offset=".4" stop-color="#3DDCFF"/>
+      <stop offset=".7" stop-color="#FF8A3D"/>
+      <stop offset="1" stop-color="#FA2D48"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <radialGradient id="vig" cx="50%" cy="50%" r="60%">
+      <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="420" fill="#000"/>
+  <g transform="translate(640 210)" fill="none">
+    <g filter="url(#blur)" opacity=".85">
+      <ellipse rx="560" ry="300" stroke="url(#g)" stroke-width="22"/>
+      <ellipse rx="470" ry="250" stroke="url(#g2)" stroke-width="14" transform="rotate(-6)"/>
+    </g>
+    <g filter="url(#soft)" opacity=".9">
+      <ellipse rx="540" ry="286" stroke="url(#g)" stroke-width="3"/>
+      <ellipse rx="496" ry="262" stroke="url(#g2)" stroke-width="2" transform="rotate(-6)"/>
+      <ellipse rx="420" ry="226" stroke="url(#g)" stroke-width="1.5" transform="rotate(4)" opacity=".7"/>
+    </g>
+  </g>
+  <rect width="1280" height="420" fill="url(#vig)"/>
+  <g transform="translate(640 196)">
+    <g transform="translate(-262 -52)">
+      <circle cx="52" cy="52" r="40" fill="none" stroke="url(#g)" stroke-width="13"/>
+      <circle cx="52" cy="52" r="13" fill="url(#g)"/>
+    </g>
+    <text x="-130" y="34" fill="#F5F5F7" font-family="'SF Pro Rounded', ui-rounded, Nunito, 'Arial Rounded MT Bold', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="122" letter-spacing="-4">amusic</text>
+    <text x="0" y="108" text-anchor="middle" fill="#A1A1A6" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26">Lossless · Hi-Res · Dolby Atmos → FLAC — ngay trong Terminal</text>
+  </g>
+</svg>

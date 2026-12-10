@@ -1,0 +1,562 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 584" width="850" height="584">
+  <title>amusic — giao diện trong Terminal</title>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FA2D48"/><stop offset=".35" stop-color="#FF8A3D"/>
+      <stop offset=".7" stop-color="#3DDCFF"/><stop offset="1" stop-color="#5B6CFF"/>
+    </linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="848.5" height="582.5" rx="12" fill="#0B0B0E" stroke="url(#edge)" stroke-width="1.5"/>
+  <path d="M1.5 34H848.5" stroke="#ffffff14"/>
+  <circle cx="20" cy="17" r="6" fill="#FF5F57"/><circle cx="40" cy="17" r="6" fill="#FEBC2E"/><circle cx="60" cy="17" r="6" fill="#28C840"/>
+  <text x="425" y="21.5" text-anchor="middle" fill="#6E6E73" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">amusic — zsh — 96×26</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve">
+    <text x="30.4" y="60.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(250,45,72)" font-weight="700">◉</text>
+    <text x="47.2" y="60.4" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7" font-weight="700">amusic</text>
+    <text x="114.4" y="60.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="139.6" y="60.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Apple</text>
+    <text x="190.0" y="60.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Music</text>
+    <text x="240.4" y="60.4" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">downloader</text>
+    <text x="601.6" y="60.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#30D158">●</text>
+    <text x="618.4" y="60.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">sẵn</text>
+    <text x="652.0" y="60.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">sàng</text>
+    <text x="694.0" y="60.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">·</text>
+    <text x="710.8" y="60.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">vn</text>
+    <text x="744.4" y="60.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="769.6" y="60.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">→</text>
+    <text x="786.4" y="60.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">FLAC</text>
+    <text x="47.2" y="80.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Bài</text>
+    <text x="80.8" y="80.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">hát</text>
+    <text x="139.6" y="80.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Album</text>
+    <text x="215.2" y="80.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7" font-weight="700">Nghệ</text>
+    <text x="257.2" y="80.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7" font-weight="700">sĩ</text>
+    <text x="778.0" y="80.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">tab</text>
+    <text x="811.6" y="80.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">⇄</text>
+    <text x="47.2" y="140.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(250,45,72)" font-weight="700">›</text>
+    <text x="64.0" y="140.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Lam</text>
+    <text x="97.6" y="140.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Phong</text>
+    <text x="30.4" y="200.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">Lam</text>
+    <text x="64.0" y="200.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">Phong</text>
+    <text x="114.4" y="200.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">·</text>
+    <text x="131.2" y="200.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">5</text>
+    <text x="148.0" y="200.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">album</text>
+    <text x="30.4" y="240.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(250,45,72)" font-weight="700">❯</text>
+    <text x="47.2" y="240.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7" font-weight="700">Mùa</text>
+    <text x="80.8" y="240.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7" font-weight="700">Mưa</text>
+    <text x="122.8" y="240.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="156.4" y="240.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="206.8" y="240.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="223.6" y="240.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">2024</text>
+    <text x="265.6" y="240.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="282.4" y="240.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">12</text>
+    <text x="307.6" y="240.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">bài</text>
+    <rect x="660.4" y="228" width="67.2" height="16" rx="2" fill="#FF8A3D"/>
+    <text x="668.8" y="240.4" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#000" font-weight="700">Hi-Res</text>
+    <rect x="736.0" y="228" width="84.0" height="16" rx="2" fill="#FA2D48"/>
+    <text x="744.4" y="240.4" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#fff" font-weight="700">Lossless</text>
+    <text x="47.2" y="260.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Phố</text>
+    <text x="80.8" y="260.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Đêm</text>
+    <text x="122.8" y="260.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="156.4" y="260.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="206.8" y="260.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="223.6" y="260.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">2022</text>
+    <text x="265.6" y="260.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="282.4" y="260.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">10</text>
+    <text x="307.6" y="260.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">bài</text>
+    <rect x="668.8" y="248" width="58.8" height="16" rx="2" fill="#3DDCFF"/>
+    <text x="677.2" y="260.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#000" font-weight="700">Atmos</text>
+    <rect x="736.0" y="248" width="84.0" height="16" rx="2" fill="#FA2D48"/>
+    <text x="744.4" y="260.4" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#fff" font-weight="700">Lossless</text>
+    <text x="47.2" y="280.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Bản</text>
+    <text x="80.8" y="280.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Mộc</text>
+    <text x="114.4" y="280.4" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">(Live)</text>
+    <text x="181.6" y="280.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="215.2" y="280.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="265.6" y="280.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="282.4" y="280.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">2021</text>
+    <text x="324.4" y="280.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="341.2" y="280.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">8</text>
+    <text x="358.0" y="280.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">bài</text>
+    <rect x="736.0" y="268" width="84.0" height="16" rx="2" fill="#FA2D48"/>
+    <text x="744.4" y="280.4" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#fff" font-weight="700">Lossless</text>
+    <text x="47.2" y="300.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Gió</text>
+    <text x="80.8" y="300.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Bấc</text>
+    <text x="122.8" y="300.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="156.4" y="300.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="206.8" y="300.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="223.6" y="300.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">2019</text>
+    <text x="265.6" y="300.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="282.4" y="300.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">11</text>
+    <text x="307.6" y="300.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">bài</text>
+    <rect x="736.0" y="288" width="84.0" height="16" rx="2" fill="#FA2D48"/>
+    <text x="744.4" y="300.4" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#fff" font-weight="700">Lossless</text>
+    <text x="47.2" y="320.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Khói</text>
+    <text x="97.6" y="320.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="131.2" y="320.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="181.6" y="320.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="198.4" y="320.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">2018</text>
+    <text x="240.4" y="320.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="257.2" y="320.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">1</text>
+    <text x="274.0" y="320.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">bài</text>
+    <rect x="660.4" y="308" width="67.2" height="16" rx="2" fill="#FF8A3D"/>
+    <text x="668.8" y="320.4" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#000" font-weight="700">Hi-Res</text>
+    <rect x="736.0" y="308" width="84.0" height="16" rx="2" fill="#FA2D48"/>
+    <text x="744.4" y="320.4" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#fff" font-weight="700">Lossless</text>
+    <text x="55.6" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(251,58,71)" font-weight="700">H</text>
+    <text x="64.0" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(251,70,69)" font-weight="700">à</text>
+    <text x="72.4" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(252,83,68)" font-weight="700">n</text>
+    <text x="80.8" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(253,96,66)" font-weight="700">g</text>
+    <text x="97.6" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(254,121,63)" font-weight="700">đ</text>
+    <text x="106.0" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(255,134,62)" font-weight="700">ợ</text>
+    <text x="114.4" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(237,145,79)" font-weight="700">i</text>
+    <text x="131.2" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(184,168,132)" font-weight="700">●</text>
+    <text x="148.0" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="164.8" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#FF8A3D">1</text>
+    <text x="181.6" y="420.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#FF8A3D">đang</text>
+    <text x="223.6" y="420.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#FF8A3D">tải</text>
+    <text x="257.2" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="274.0" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">2</text>
+    <text x="290.8" y="420.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6">chờ</text>
+    <text x="324.4" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="341.2" y="420.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#30D158">1</text>
+    <text x="358.0" y="420.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#30D158">xong</text>
+    <text x="47.2" y="440.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#30D158">✓</text>
+    <text x="64.0" y="440.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Khói</text>
+    <text x="106.0" y="440.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="122.8" y="440.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="156.4" y="440.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="576.4" y="440.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">1</text>
+    <text x="593.2" y="440.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">bài</text>
+    <text x="626.8" y="440.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="643.6" y="440.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">9s</text>
+    <text x="677.2" y="440.4" textLength="100.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">24-bit/48kHz</text>
+    <text x="786.4" y="440.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">FLAC</text>
+    <text x="47.2" y="460.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#FA2D48">◓</text>
+    <text x="64.0" y="460.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7" font-weight="700">Mùa</text>
+    <text x="97.6" y="460.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7" font-weight="700">Mưa</text>
+    <text x="131.2" y="460.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="148.0" y="460.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="181.6" y="460.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="677.2" y="460.4" textLength="100.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">24-bit/96kHz</text>
+    <text x="786.4" y="460.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">FLAC</text>
+    <text x="349.6" y="480.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7" font-weight="700">83%</text>
+    <text x="391.6" y="480.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">10/12</text>
+    <text x="442.0" y="480.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="458.8" y="480.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Tạnh</text>
+    <text x="500.8" y="480.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="517.6" y="480.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">đang</text>
+    <text x="559.6" y="480.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">tải</text>
+    <text x="47.2" y="500.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">◌</text>
+    <text x="64.0" y="500.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Phố</text>
+    <text x="97.6" y="500.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Đêm</text>
+    <text x="131.2" y="500.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="148.0" y="500.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="181.6" y="500.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="618.4" y="500.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">chờ</text>
+    <text x="660.4" y="500.4" textLength="117.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">16-bit/44.1kHz</text>
+    <text x="786.4" y="500.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">FLAC</text>
+    <text x="30.4" y="520.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(250,45,72)" font-weight="700">❯</text>
+    <text x="47.2" y="520.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">◌</text>
+    <text x="64.0" y="520.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Gió</text>
+    <text x="97.6" y="520.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#F5F5F7">Bấc</text>
+    <text x="131.2" y="520.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="148.0" y="520.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Lam</text>
+    <text x="181.6" y="520.4" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">Phong</text>
+    <text x="635.2" y="520.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">chờ</text>
+    <text x="677.2" y="520.4" textLength="100.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">24-bit/48kHz</text>
+    <text x="786.4" y="520.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">FLAC</text>
+    <text x="30.4" y="560.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6" font-weight="700">↑↓</text>
+    <text x="55.6" y="560.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">chọn</text>
+    <text x="97.6" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="114.4" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6" font-weight="700">x</text>
+    <text x="131.2" y="560.4" textLength="58.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">huỷ/xoá</text>
+    <text x="198.4" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="215.2" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6" font-weight="700">r</text>
+    <text x="232.0" y="560.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">thử</text>
+    <text x="265.6" y="560.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">lại</text>
+    <text x="299.2" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="316.0" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6" font-weight="700">o</text>
+    <text x="332.8" y="560.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">mở</text>
+    <text x="358.0" y="560.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">file</text>
+    <text x="400.0" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="416.8" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6" font-weight="700">c</text>
+    <text x="433.6" y="560.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">dọn</text>
+    <text x="467.2" y="560.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">mục</text>
+    <text x="500.8" y="560.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">xong</text>
+    <text x="542.8" y="560.4" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">·</text>
+    <text x="559.6" y="560.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#A1A1A6" font-weight="700">esc</text>
+    <text x="593.2" y="560.4" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">về</text>
+    <text x="618.4" y="560.4" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">tìm</text>
+    <text x="652.0" y="560.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#6E6E73">kiếm</text>
+  </g>
+  <g stroke-linecap="round">
+    <path d="M30.4 96H38.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M38.8 96H47.199999999999996" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M47.2 96H55.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M55.6 96H64" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M64 96H72.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M72.4 96H80.80000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M80.80000000000001 96H89.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M89.2 96H97.60000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M97.60000000000001 96H106.00000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M106 96H114.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M114.4 96H122.80000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M122.80000000000001 96H131.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M131.2 96H139.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M139.60000000000002 96H148.00000000000003" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M148 96H156.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M156.4 96H164.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M164.8 96H173.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M173.20000000000002 96H181.60000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M181.6 96H190" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M190 96H198.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M198.4 96H206.8" stroke="rgb(250,45,72)" stroke-width="3" fill="none"/>
+    <path d="M206.8 96H215.20000000000002" stroke="rgb(252,73,69)" stroke-width="3" fill="none"/>
+    <path d="M215.20000000000002 96H223.60000000000002" stroke="rgb(253,101,65)" stroke-width="3" fill="none"/>
+    <path d="M223.60000000000002 96H232.00000000000003" stroke="rgb(255,129,62)" stroke-width="3" fill="none"/>
+    <path d="M232 96H240.4" stroke="rgb(216,154,100)" stroke-width="3" fill="none"/>
+    <path d="M240.4 96H248.8" stroke="rgb(158,179,158)" stroke-width="3" fill="none"/>
+    <path d="M248.8 96H257.2" stroke="rgb(100,204,216)" stroke-width="3" fill="none"/>
+    <path d="M257.20000000000005 96H265.6" stroke="rgb(64,209,255)" stroke-width="3" fill="none"/>
+    <path d="M265.6 96H274" stroke="rgb(73,175,255)" stroke-width="3" fill="none"/>
+    <path d="M274 96H282.4" stroke="rgb(82,142,255)" stroke-width="3" fill="none"/>
+    <path d="M282.40000000000003 96H290.8" stroke="rgb(91,108,255)" stroke-width="3" fill="none"/>
+    <path d="M290.8 96H299.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M299.2 96H307.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M307.6 96H316" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M316 96H324.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M324.40000000000003 96H332.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M332.8 96H341.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M341.2 96H349.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M349.6 96H358" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M358 96H366.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M366.40000000000003 96H374.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M374.8 96H383.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M383.2 96H391.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M391.6 96H400" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M400 96H408.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M408.40000000000003 96H416.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M416.8 96H425.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M425.20000000000005 96H433.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M433.6 96H442" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M442 96H450.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M450.40000000000003 96H458.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M458.8 96H467.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M467.20000000000005 96H475.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M475.6 96H484" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M484 96H492.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M492.40000000000003 96H500.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M500.8 96H509.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M509.20000000000005 96H517.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M517.6 96H526" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M526 96H534.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M534.4 96H542.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M542.8000000000001 96H551.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M551.2 96H559.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M559.6 96H568" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M568 96H576.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M576.4 96H584.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M584.8000000000001 96H593.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M593.2 96H601.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M601.6 96H610" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M610 96H618.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M618.4 96H626.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M626.8000000000001 96H635.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M635.2 96H643.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M643.6 96H652" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M652 96H660.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M660.4 96H668.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M668.8000000000001 96H677.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M677.2 96H685.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M685.6 96H694" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M694 96H702.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M702.4 96H710.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M710.8000000000001 96H719.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M719.2 96H727.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M727.6 96H736" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M736 96H744.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M744.4 96H752.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M752.8000000000001 96H761.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M761.2 96H769.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M769.6 96H778" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M778 96H786.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M786.4 96H794.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M794.8000000000001 96H803.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M803.2 96H811.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M811.6 96H820" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M38.8 116H38.6Q34.6 116 34.6 120V126" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M38.8 116H47.199999999999996" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M47.2 116H55.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M55.6 116H64" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M64 116H72.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M72.4 116H80.80000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M80.80000000000001 116H89.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M89.2 116H97.60000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M97.60000000000001 116H106.00000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M106 116H114.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M114.4 116H122.80000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M122.80000000000001 116H131.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M131.2 116H139.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M139.60000000000002 116H148.00000000000003" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M148 116H156.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M156.4 116H164.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M164.8 116H173.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M173.20000000000002 116H181.60000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M181.6 116H190" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M190 116H198.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M198.4 116H206.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M206.8 116H215.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M215.20000000000002 116H223.60000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M223.60000000000002 116H232.00000000000003" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M232 116H240.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M240.4 116H248.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M248.8 116H257.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M257.20000000000005 116H265.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M265.6 116H274" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M274 116H282.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M282.40000000000003 116H290.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M290.8 116H299.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M299.2 116H307.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M307.6 116H316" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M316 116H324.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M324.40000000000003 116H332.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M332.8 116H341.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M341.2 116H349.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M349.6 116H358" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M358 116H366.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M366.40000000000003 116H374.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M374.8 116H383.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M383.2 116H391.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M391.6 116H400" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M400 116H408.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M408.40000000000003 116H416.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M416.8 116H425.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M425.20000000000005 116H433.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M433.6 116H442" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M442 116H450.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M450.40000000000003 116H458.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M458.8 116H467.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M467.20000000000005 116H475.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M475.6 116H484" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M484 116H492.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M492.40000000000003 116H500.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M500.8 116H509.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M509.20000000000005 116H517.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M517.6 116H526" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M526 116H534.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M534.4 116H542.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M542.8000000000001 116H551.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M551.2 116H559.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M559.6 116H568" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M568 116H576.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M576.4 116H584.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M584.8000000000001 116H593.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M593.2 116H601.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M601.6 116H610" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M610 116H618.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M618.4 116H626.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M626.8000000000001 116H635.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M635.2 116H643.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M643.6 116H652" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M652 116H660.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M660.4 116H668.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M668.8000000000001 116H677.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M677.2 116H685.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M685.6 116H694" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M694 116H702.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M702.4 116H710.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M710.8000000000001 116H719.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M719.2 116H727.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M727.6 116H736" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M736 116H744.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M744.4 116H752.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M752.8000000000001 116H761.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M761.2 116H769.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M769.6 116H778" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M778 116H786.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M786.4 116H794.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M794.8000000000001 116H803.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M803.2 116H811.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M811.6 116H811.8000000000001Q815.8000000000001 116 815.8000000000001 120V126" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M34.6 126V146" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M815.8000000000001 126V146" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M34.6 146V152Q34.6 156 38.6 156H38.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M38.8 156H47.199999999999996" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M47.2 156H55.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M55.6 156H64" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M64 156H72.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M72.4 156H80.80000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M80.80000000000001 156H89.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M89.2 156H97.60000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M97.60000000000001 156H106.00000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M106 156H114.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M114.4 156H122.80000000000001" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M122.80000000000001 156H131.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M131.2 156H139.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M139.60000000000002 156H148.00000000000003" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M148 156H156.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M156.4 156H164.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M164.8 156H173.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M173.20000000000002 156H181.60000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M181.6 156H190" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M190 156H198.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M198.4 156H206.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M206.8 156H215.20000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M215.20000000000002 156H223.60000000000002" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M223.60000000000002 156H232.00000000000003" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M232 156H240.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M240.4 156H248.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M248.8 156H257.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M257.20000000000005 156H265.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M265.6 156H274" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M274 156H282.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M282.40000000000003 156H290.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M290.8 156H299.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M299.2 156H307.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M307.6 156H316" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M316 156H324.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M324.40000000000003 156H332.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M332.8 156H341.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M341.2 156H349.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M349.6 156H358" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M358 156H366.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M366.40000000000003 156H374.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M374.8 156H383.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M383.2 156H391.59999999999997" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M391.6 156H400" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M400 156H408.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M408.40000000000003 156H416.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M416.8 156H425.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M425.20000000000005 156H433.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M433.6 156H442" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M442 156H450.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M450.40000000000003 156H458.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M458.8 156H467.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M467.20000000000005 156H475.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M475.6 156H484" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M484 156H492.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M492.40000000000003 156H500.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M500.8 156H509.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M509.20000000000005 156H517.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M517.6 156H526" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M526 156H534.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M534.4 156H542.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M542.8000000000001 156H551.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M551.2 156H559.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M559.6 156H568" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M568 156H576.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M576.4 156H584.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M584.8000000000001 156H593.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M593.2 156H601.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M601.6 156H610" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M610 156H618.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M618.4 156H626.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M626.8000000000001 156H635.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M635.2 156H643.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M643.6 156H652" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M652 156H660.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M660.4 156H668.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M668.8000000000001 156H677.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M677.2 156H685.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M685.6 156H694" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M694 156H702.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M702.4 156H710.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M710.8000000000001 156H719.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M719.2 156H727.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M727.6 156H736" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M736 156H744.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M744.4 156H752.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M752.8000000000001 156H761.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M761.2 156H769.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M769.6 156H778" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M778 156H786.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M786.4 156H794.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M794.8000000000001 156H803.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M803.2 156H811.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M815.8000000000001 146V152Q815.8000000000001 156 811.8000000000001 156H811.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M30.4 416H38.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M38.8 416H47.199999999999996" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M400 416H408.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M408.40000000000003 416H416.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M416.8 416H425.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M425.20000000000005 416H433.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M433.6 416H442" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M442 416H450.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M450.40000000000003 416H458.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M458.8 416H467.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M467.20000000000005 416H475.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M475.6 416H484" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M484 416H492.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M492.40000000000003 416H500.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M500.8 416H509.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M509.20000000000005 416H517.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M517.6 416H526" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M526 416H534.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M534.4 416H542.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M542.8000000000001 416H551.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M551.2 416H559.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M559.6 416H568" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M568 416H576.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M576.4 416H584.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M584.8000000000001 416H593.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M593.2 416H601.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M601.6 416H610" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M610 416H618.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M618.4 416H626.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M626.8000000000001 416H635.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M635.2 416H643.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M643.6 416H652" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M652 416H660.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M660.4 416H668.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M668.8000000000001 416H677.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M677.2 416H685.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M685.6 416H694" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M694 416H702.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M702.4 416H710.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M710.8000000000001 416H719.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M719.2 416H727.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M727.6 416H736" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M736 416H744.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M744.4 416H752.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M752.8000000000001 416H761.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M761.2 416H769.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M769.6 416H778" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M778 416H786.4" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M786.4 416H794.8" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M794.8000000000001 416H803.2" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M803.2 416H811.6" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M811.6 416H820" stroke="#2C2C2E" stroke-width="1.2" fill="none"/>
+    <path d="M64 476H72.4" stroke="rgb(250,45,72)" stroke-width="3" fill="none"/>
+    <path d="M72.4 476H80.80000000000001" stroke="rgb(250,54,71)" stroke-width="3" fill="none"/>
+    <path d="M80.80000000000001 476H89.20000000000002" stroke="rgb(251,63,70)" stroke-width="3" fill="none"/>
+    <path d="M89.2 476H97.60000000000001" stroke="rgb(251,72,69)" stroke-width="3" fill="none"/>
+    <path d="M97.60000000000001 476H106.00000000000001" stroke="rgb(252,81,68)" stroke-width="3" fill="none"/>
+    <path d="M106 476H114.4" stroke="rgb(252,90,67)" stroke-width="3" fill="none"/>
+    <path d="M114.4 476H122.80000000000001" stroke="rgb(253,99,66)" stroke-width="3" fill="none"/>
+    <path d="M122.80000000000001 476H131.20000000000002" stroke="rgb(253,108,65)" stroke-width="3" fill="none"/>
+    <path d="M131.2 476H139.6" stroke="rgb(254,117,63)" stroke-width="3" fill="none"/>
+    <path d="M139.60000000000002 476H148.00000000000003" stroke="rgb(254,126,62)" stroke-width="3" fill="none"/>
+    <path d="M148 476H156.4" stroke="rgb(255,135,61)" stroke-width="3" fill="none"/>
+    <path d="M156.4 476H164.8" stroke="rgb(242,143,74)" stroke-width="3" fill="none"/>
+    <path d="M164.8 476H173.20000000000002" stroke="rgb(224,151,92)" stroke-width="3" fill="none"/>
+    <path d="M173.20000000000002 476H181.60000000000002" stroke="rgb(205,159,111)" stroke-width="3" fill="none"/>
+    <path d="M181.6 476H190" stroke="rgb(186,167,130)" stroke-width="3" fill="none"/>
+    <path d="M190 476H198.4" stroke="rgb(167,175,149)" stroke-width="3" fill="none"/>
+    <path d="M198.4 476H206.8" stroke="rgb(149,183,167)" stroke-width="3" fill="none"/>
+    <path d="M206.8 476H215.20000000000002" stroke="rgb(130,191,186)" stroke-width="3" fill="none"/>
+    <path d="M215.20000000000002 476H223.60000000000002" stroke="rgb(111,199,205)" stroke-width="3" fill="none"/>
+    <path d="M223.60000000000002 476H232.00000000000003" stroke="rgb(92,207,224)" stroke-width="3" fill="none"/>
+    <path d="M232 476H240.4" stroke="rgb(74,215,242)" stroke-width="3" fill="none"/>
+    <path d="M240.4 476H248.8" stroke="rgb(62,216,255)" stroke-width="3" fill="none"/>
+    <path d="M248.8 476H257.2" stroke="rgb(65,206,255)" stroke-width="3" fill="none"/>
+    <path d="M257.20000000000005 476H265.6" stroke="rgb(68,195,255)" stroke-width="3" fill="none"/>
+    <path d="M265.6 476H274" stroke="rgb(71,184,255)" stroke-width="3" fill="none"/>
+    <path d="M274 476H282.4" stroke="rgb(74,173,255)" stroke-width="3" fill="none"/>
+    <path d="M282.40000000000003 476H290.8" stroke="rgb(76,162,255)" stroke-width="3" fill="none"/>
+    <path d="M290.8 476H299.2" stroke="#2C2C2E" stroke-width="3" fill="none"/>
+    <path d="M299.2 476H307.59999999999997" stroke="#2C2C2E" stroke-width="3" fill="none"/>
+    <path d="M307.6 476H316" stroke="#2C2C2E" stroke-width="3" fill="none"/>
+    <path d="M316 476H324.4" stroke="#2C2C2E" stroke-width="3" fill="none"/>
+    <path d="M324.40000000000003 476H332.8" stroke="#2C2C2E" stroke-width="3" fill="none"/>
+  </g>
+</svg>

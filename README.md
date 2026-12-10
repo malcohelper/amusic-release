@@ -1,3 +1,14 @@
+<p align="center">
+  <a href="https://malcohelper.github.io/amusic-release/"><img src="docs/assets/banner.svg" alt="amusic — Lossless · Hi-Res · Dolby Atmos → FLAC, ngay trong Terminal" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://malcohelper.github.io/amusic-release/"><b>Trang giới thiệu</b></a> ·
+  <a href="https://github.com/malcohelper/amusic-release/releases/latest">Bản mới nhất</a> ·
+  <a href="#cài-đặt">Cài đặt</a> ·
+  <a href="#dùng">Cách dùng</a>
+</p>
+
 # amusic
 
 Tải nhạc Apple Music chất lượng cao (ALAC/Hi-Res → FLAC, Dolby Atmos, AAC) với
@@ -5,6 +16,10 @@ giao diện dòng lệnh gọn — tìm, chọn chất lượng, và hàng đợ
 Apple Silicon.
 
 > Cần **token kích hoạt** do người cấp phần mềm phát cho bạn.
+
+<p align="center">
+  <img src="docs/assets/terminal.svg" alt="Giao diện amusic: kết quả tìm album kèm nhãn Hi-Res/Lossless/Atmos và hàng đợi tải đang đổi sang FLAC" width="100%">
+</p>
 
 ## Cài đặt
 
@@ -67,3 +82,9 @@ Phím trong hàng đợi: `x` huỷ/xoá · `r` thử lại · `o` mở file · 
 ```bash
 rm -rf ~/Applications/amusic ~/.local/bin/amusic ~/.amusic
 ```
+
+---
+
+<sub>amusic là dự án độc lập, không liên kết và không được Apple Inc. bảo trợ.
+Apple Music là nhãn hiệu của Apple Inc. Gói cài có kèm FFmpeg (LGPL v2.1+) —
+xem `amdl/FFMPEG-LICENSE.txt`.</sub>

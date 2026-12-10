@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>amusic — nhạc Lossless ngay trong Terminal</title>
+  <meta name="description" content="amusic: tải nhạc Apple Music chất lượng gốc (Lossless, Hi-Res, Dolby Atmos) ngay trong Terminal trên Mac. FLAC mặc định, ffmpeg kèm sẵn.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="amusic — nhạc Lossless ngay trong Terminal">
+  <meta property="og:description" content="Lossless · Hi-Res · Dolby Atmos → FLAC. Tìm, chọn, tải — gọn trong một cửa sổ Terminal.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+        "motion": "https://cdn.jsdelivr.net/npm/motion@11.11.17/+esm"
+    } }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#install">Bỏ qua tới phần cài đặt</a>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="amusic">
+      <img src="assets/mark.svg" alt="" width="26" height="26">
+      <span>amusic</span>
+    </a>
+    <nav>
+      <a href="#how">Cách dùng</a>
+      <a href="#features">Tính năng</a>
+      <a href="#install">Cài đặt</a>
+      <a class="nav-gh" href="https://github.com/malcohelper/amusic-release/releases/latest">Tải về</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-gl" id="hero-gl" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <a class="pill reveal-hero" href="https://github.com/malcohelper/amusic-release/releases/latest">
+          <span class="pill-dot"></span><span id="ver">v0.1.9</span> · FLAC mặc định, ffmpeg kèm sẵn <span aria-hidden="true">→</span>
+        </a>
+        <h1 class="wordmark" aria-label="amusic">
+          <img class="wordmark-mark" src="assets/mark.svg" alt="" aria-hidden="true">
+          <span class="wordmark-text" aria-hidden="true">amusic</span>
+        </h1>
+        <p class="tagline reveal-hero">Nhạc chất lượng gốc, tải ngay trong Terminal.</p>
+        <p class="sub reveal-hero">Lossless · Hi-Res tới 24-bit/192kHz · Dolby Atmos. Lưu thành FLAC, giữ nguyên lời bài hát và ảnh bìa. Dành cho Mac Apple Silicon.</p>
+        <div class="cta reveal-hero">
+          <div class="cmd" data-copy>
+            <span class="cmd-prompt">$</span>
+            <code>/bin/zsh -c "$(curl -fsSL https://raw.githubusercontent.com/malcohelper/amusic-release/main/install.sh)"</code>
+            <button type="button" class="copy" aria-label="Sao chép lệnh cài">Sao chép</button>
+          </div>
+          <a class="ghost" href="#how">Xem cách hoạt động ↓</a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- SHOWCASE: live terminal, rendered in three.js -->
+    <section class="show" id="how" aria-label="Cách dùng amusic">
+      <div class="show-stage">
+        <div class="term" id="term" role="img" aria-label="Mô phỏng giao diện amusic trong Terminal">
+          <div class="keycap" id="keycap" aria-hidden="true"></div>
+        </div>
+        <ol class="dots" aria-hidden="true">
+          <li class="on"></li><li></li><li></li><li></li>
+        </ol>
+      </div>
+      <div class="steps">
+        <article class="step on" data-scene="0">
+          <span class="step-n">01</span>
+          <h2>Tìm như gõ tin nhắn</h2>
+          <p>Gõ có dấu bằng bộ gõ macOS: <b>Khói</b> hay <b>Khoi</b> đều ra kết quả. Mỗi kết quả có sẵn nhãn
+            <span class="b b-hires">Hi-Res</span> <span class="b b-lossless">Lossless</span> <span class="b b-atmos">Atmos</span>.</p>
+          <p class="keys"><kbd>tab</kbd> đổi Bài hát / Album / Nghệ sĩ · dán link Apple Music rồi <kbd>enter</kbd></p>
+        </article>
+        <article class="step" data-scene="1">
+          <span class="step-n">02</span>
+          <h2>Chọn nhiều, tải một lần</h2>
+          <p>Mở nghệ sĩ là thấy hết album. Bấm <kbd>space</kbd> để chọn từng album, <kbd>ctrl+a</kbd> để chọn tất cả. Mỗi mục thành một lượt tải riêng.</p>
+          <p class="keys"><kbd>↓</kbd> vào danh sách · <kbd>ctrl+d</kbd> tải cả album · <kbd>esc</kbd> bỏ chọn</p>
+        </article>
+        <article class="step" data-scene="2">
+          <span class="step-n">03</span>
+          <h2>FLAC hay ALAC — bạn chọn</h2>
+          <p>Chọn chất lượng một lần cho cả lô. Mặc định bản Lossless lưu thành <b>.flac</b>, âm thanh giữ nguyên từng bit. Muốn giữ <b>.m4a (ALAC)</b>? Bấm <kbd>f</kbd>, app nhớ cho lần sau.</p>
+          <p class="keys"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> chọn nhanh · <kbd>f</kbd> đổi FLAC ⇄ ALAC</p>
+        </article>
+        <article class="step" data-scene="3">
+          <span class="step-n">04</span>
+          <h2>Hàng đợi chạy nền</h2>
+          <p>Vừa tải vừa tìm bài khác. Từng album hiện tiến độ, bài đang tải và bước đổi FLAC.</p>
+          <p class="keys"><kbd>ctrl+t</kbd> hàng đợi · <kbd>x</kbd> huỷ · <kbd>r</kbd> thử lại · <kbd>o</kbd> mở file</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+      <h2 class="h2 reveal">Âm thanh như bản gốc.<br><span class="grad">Không cần cài thêm gì.</span></h2>
+      <div class="grid">
+        <article class="card">
+          <div class="ic ic-wave" aria-hidden="true"></div>
+          <h3>Lossless &amp; Hi-Res</h3>
+          <p>Tải đúng bản phát hành: ALAC 16-bit tới 24-bit/192kHz, không nén lại.</p>
+        </article>
+        <article class="card">
+          <div class="ic ic-flac" aria-hidden="true">.flac</div>
+          <h3>FLAC mặc định</h3>
+          <p>ffmpeg đã kèm sẵn trong app — không cần Homebrew. Âm thanh giống hệt bản gốc từng bit.</p>
+        </article>
+        <article class="card">
+          <div class="ic ic-atmos" aria-hidden="true"></div>
+          <h3>Dolby Atmos &amp; AAC</h3>
+          <p>Có bản Atmos là tải được Atmos. AAC 256 kbps cho thư viện nhẹ.</p>
+        </article>
+        <article class="card">
+          <div class="ic ic-tag" aria-hidden="true"></div>
+          <h3>Lời bài hát &amp; ảnh bìa</h3>
+          <p>Tag đầy đủ, ảnh bìa và lời bài hát nằm ngay trong file, sẵn cho mọi trình phát.</p>
+        </article>
+        <article class="card">
+          <div class="ic ic-folder" aria-hidden="true"></div>
+          <h3>Lưu ở đâu cũng được</h3>
+          <p><kbd>ctrl+s</kbd> để đổi thư mục: gõ đường dẫn, kéo thả từ Finder, hay chọn ổ USB.</p>
+        </article>
+        <article class="card">
+          <div class="ic ic-update" aria-hidden="true"></div>
+          <h3>Cập nhật một lệnh</h3>
+          <p><code>amusic update</code> lấy bản mới, giữ nguyên giấy phép, đăng nhập và cài đặt.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- INSTALL -->
+    <section class="install" id="install">
+      <h2 class="h2 reveal">Bắt đầu trong <span class="grad">4 bước</span></h2>
+      <ol class="how">
+        <li class="reveal">
+          <h3>Cài đặt</h3>
+          <p>Mở <b>Terminal</b>, dán lệnh này. App được cài vào <code>~/Applications/amusic</code> và tạo lệnh <code>amusic</code>.</p>
+          <div class="cmd" data-copy>
+            <span class="cmd-prompt">$</span>
+            <code>/bin/zsh -c "$(curl -fsSL https://raw.githubusercontent.com/malcohelper/amusic-release/main/install.sh)"</code>
+            <button type="button" class="copy" aria-label="Sao chép lệnh cài">Sao chép</button>
+          </div>
+        </li>
+        <li class="reveal">
+          <h3>Kích hoạt</h3>
+          <p>Chạy <code>amusic</code>. Màn hình hiện <b>Machine ID</b> (dạng <code>XXXX-XXXX-XXX</code>) — gửi ID này cho người cấp phần mềm, rồi dán mã <code>AMUSIC-…</code> nhận được vào ô <b>Token</b>.</p>
+          <p class="note">Token khoá theo máy: chỉ chạy trên đúng máy đã lấy Machine ID.</p>
+        </li>
+        <li class="reveal">
+          <h3>Đăng nhập Apple Music</h3>
+          <p>Trong amusic bấm <kbd>ctrl+l</kbd>, nhập Apple ID và mật khẩu (thêm mã 2FA nếu được hỏi). Mật khẩu chỉ gửi cho wrapper chạy nội bộ trên máy bạn.</p>
+        </li>
+        <li class="reveal">
+          <h3>Tìm và tải</h3>
+          <p>Gõ tên bài, album hay nghệ sĩ — hoặc dán link — rồi <kbd>enter</kbd>. Nhạc nằm trong <code>AM-Lossless</code>, <code>AM-Atmos</code>, <code>AM-AAC</code>.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SHORTCUTS -->
+    <section class="keys-sec" id="keys">
+      <h2 class="h2 reveal">Phím tắt</h2>
+      <div class="kgrid reveal">
+        <div><kbd>enter</kbd><span>chọn · mở album · xem album nghệ sĩ</span></div>
+        <div><kbd>tab</kbd><span>đổi Bài hát / Album / Nghệ sĩ</span></div>
+        <div><kbd>↓</kbd> <kbd>space</kbd><span>vào danh sách, chọn nhiều mục</span></div>
+        <div><kbd>ctrl+a</kbd><span>chọn tất cả</span></div>
+        <div><kbd>ctrl+d</kbd><span>tải cả album</span></div>
+        <div><kbd>f</kbd><span>đổi FLAC ⇄ ALAC (bảng chất lượng)</span></div>
+        <div><kbd>ctrl+t</kbd><span>hàng đợi</span></div>
+        <div><kbd>ctrl+s</kbd><span>đổi nơi lưu nhạc</span></div>
+        <div><kbd>ctrl+o</kbd><span>mở thư mục nhạc</span></div>
+        <div><kbd>ctrl+l</kbd><span>đăng nhập Apple Music</span></div>
+        <div><kbd>x</kbd> <kbd>r</kbd> <kbd>o</kbd> <kbd>c</kbd><span>hàng đợi: huỷ · thử lại · mở file · dọn mục xong</span></div>
+        <div><kbd>ctrl+c</kbd><span>thoát</span></div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="final-ring" aria-hidden="true"></div>
+      <h2 class="h2 reveal">Thư viện Lossless của bạn<br>bắt đầu từ một dòng lệnh.</h2>
+      <div class="reveal final-cta">
+        <a class="btn" href="#install">Cài amusic</a>
+        <a class="ghost" href="https://github.com/malcohelper/amusic-release/releases/latest">Ghi chú phát hành →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Dành cho Mac Apple Silicon. Cần tài khoản Apple Music và token kích hoạt.</p>
+    <p>amusic là dự án độc lập, không liên kết và không được Apple Inc. bảo trợ. Apple Music là nhãn hiệu của Apple Inc.
+      Gói cài có kèm <a href="https://ffmpeg.org">FFmpeg</a> (LGPL v2.1+) — xem <code>amdl/FFMPEG-LICENSE.txt</code>.</p>
+    <p><a href="https://github.com/malcohelper/amusic-release">GitHub</a> · <a href="https://github.com/malcohelper/amusic-release/releases">Các bản phát hành</a></p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
