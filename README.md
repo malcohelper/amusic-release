@@ -39,6 +39,10 @@ trên máy bạn, không gửi đi đâu khác.
 - Gõ để **tìm** bài hát / album / nghệ sĩ — `tab` để đổi loại. Gõ có dấu được
   (Telex/VNI của macOS), ví dụ `Khói`; gõ không dấu `Khoi` cũng ra.
 - `enter` chọn bài → chọn chất lượng; `enter` trên album để **chọn từng bài**.
+- **FLAC / ALAC:** mặc định bản Lossless được lưu dạng `.flac` (ffmpeg đã kèm sẵn
+  trong app, không cần cài gì). Muốn giữ ALAC `.m4a` thì trong bảng chọn chất
+  lượng bấm `f` — app nhớ lựa chọn cho lần sau, bấm `f` lần nữa để quay lại FLAC.
+  Bản AAC/Atmos luôn giữ `.m4a`.
 - `ctrl+d` trên một album trong danh sách → **tải cả album** luôn, không cần mở.
 - **Chọn nhiều album/bài cùng lúc:** bấm `↓` để vào danh sách kết quả (cả danh
   sách album của nghệ sĩ), rồi `space` để chọn/bỏ từng mục, `ctrl+a` chọn tất cả,
