@@ -59,6 +59,16 @@ trên máy bạn, không gửi đi đâu khác.
   lượng bấm `f` — app nhớ lựa chọn cho lần sau, bấm `f` lần nữa để quay lại FLAC.
   Bản AAC/Atmos luôn giữ `.m4a`.
 - `ctrl+d` trên một album trong danh sách → **tải cả album** luôn, không cần mở.
+- **Xem trước khi tải:** mở album (`enter`) để thấy ngày phát hành, hãng đĩa,
+  ghi chú của Apple Music, chất lượng thật (vd 24-bit/96 kHz Hi-Res, có Atmos
+  không) kèm **dung lượng ước tính**, bao nhiêu bài có lời (lời đồng bộ). Dòng
+  `▸` dưới danh sách là chi tiết bài đang chọn: chất lượng, dung lượng, người sáng tác.
+- **Nghe thử 30 giây:** `p` trong danh sách bài của album, `ctrl+n` trên một bài
+  hát trong kết quả tìm; bấm lại để dừng.
+- **Phiên bản khác** (Deluxe, Remaster…): bấm `v` khi đang mở album.
+- **✓ Đã có trên máy:** kết quả tìm và danh sách bài đánh dấu `✓ FLAC`,
+  `✓ 5/21 FLAC`… cho những gì đã nằm trong thư mục nhạc. Bảng chọn chất lượng
+  cũng báo dung lượng cần, ổ còn trống và cảnh báo nếu không đủ chỗ.
 - **Chọn nhiều album/bài cùng lúc:** bấm `↓` để vào danh sách kết quả (cả danh
   sách album của nghệ sĩ), rồi `space` để chọn/bỏ từng mục, `ctrl+a` chọn tất cả,
   `esc` bỏ chọn. `enter` chọn chất lượng một lần, mỗi mục thành một lượt tải.
@@ -68,7 +78,12 @@ trên máy bạn, không gửi đi đâu khác.
 - `ctrl+s` đổi **nơi lưu nhạc**: gõ/dán đường dẫn (vd `~/Music/amusic`,
   `/Volumes/USB/Nhac`), kéo thả thư mục từ Finder vào, hoặc `ctrl+f` để chọn
   bằng Finder; `ctrl+r` về mặc định. Bên trong sẽ có `AM-Lossless`, `AM-Atmos`, `AM-AAC`.
+- `ctrl+p` mở **Cài đặt**: FLAC/ALAC, Hi-Res tối đa, tên file, thư mục theo nghệ sĩ,
+  lời bài hát, ảnh bìa, thông báo… `←→`/`space` đổi, lưu ngay.
 - `ctrl+o` mở thư mục nhạc · `ctrl+c` thoát.
+- **Tắt app giữa chừng không mất hàng đợi:** lần mở sau amusic hỏi tải tiếp
+  (`y`) hay bỏ (`n`); bài đã tải xong được bỏ qua.
+- Khi có bản mới, góc trên hiện `⬆ vX` — bấm `ctrl+u` để xem **có gì mới**, rồi `u` để cập nhật (app tự mở lại). Sau khi cập nhật, app cho xem lại ghi chú của bản mới một lần. Đang dùng bản mới nhất thì `ctrl+u` cho xem có gì trong bản hiện tại.
 
 Phím trong hàng đợi: `x` huỷ/xoá · `r` thử lại · `o` mở file · `c` dọn mục xong.
 
@@ -76,6 +91,13 @@ Phím trong hàng đợi: `x` huỷ/xoá · `r` thử lại · `o` mở file · 
 
 - `AMUSIC_KEEP=1 amusic` — thoát mà không tắt wrapper, lần sau mở nhanh hơn.
 - `amusic classic` — menu dạng chữ kiểu cũ.
+- `amusic version` — xem phiên bản.
+
+## Gặp lỗi?
+
+Chạy `amusic doctor` — app kiểm tra kích hoạt, wrapper, mạng, cài đặt, các lần
+tải lỗi gần đây rồi **tự copy báo cáo vào clipboard**; dán gửi cho người hỗ trợ.
+Token Apple, mã kích hoạt, mật khẩu, email đều đã được che trong báo cáo.
 
 ## Gỡ
 
