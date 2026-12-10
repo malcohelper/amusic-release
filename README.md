@@ -36,10 +36,19 @@ trên máy bạn, không gửi đi đâu khác.
 
 ## Dùng
 
-- Gõ để **tìm** bài hát / album / nghệ sĩ — `tab` để đổi loại.
-- `enter` chọn bài → chọn chất lượng; mở album để **chọn từng bài**.
+- Gõ để **tìm** bài hát / album / nghệ sĩ — `tab` để đổi loại. Gõ có dấu được
+  (Telex/VNI của macOS), ví dụ `Khói`; gõ không dấu `Khoi` cũng ra.
+- `enter` chọn bài → chọn chất lượng; `enter` trên album để **chọn từng bài**.
+- `ctrl+d` trên một album trong danh sách → **tải cả album** luôn, không cần mở.
+- **Chọn nhiều album/bài cùng lúc:** bấm `↓` để vào danh sách kết quả (cả danh
+  sách album của nghệ sĩ), rồi `space` để chọn/bỏ từng mục, `ctrl+a` chọn tất cả,
+  `esc` bỏ chọn. `enter` chọn chất lượng một lần, mỗi mục thành một lượt tải.
+  Gõ chữ bất kỳ là quay lại ô tìm kiếm.
 - Dán **link** Apple Music (bài / album / playlist / nghệ sĩ) rồi `enter`.
 - `ctrl+t` xem **hàng đợi** — vừa tải vừa tìm thêm bài khác được.
+- `ctrl+s` đổi **nơi lưu nhạc**: gõ/dán đường dẫn (vd `~/Music/amusic`,
+  `/Volumes/USB/Nhac`), kéo thả thư mục từ Finder vào, hoặc `ctrl+f` để chọn
+  bằng Finder; `ctrl+r` về mặc định. Bên trong sẽ có `AM-Lossless`, `AM-Atmos`, `AM-AAC`.
 - `ctrl+o` mở thư mục nhạc · `ctrl+c` thoát.
 
 Phím trong hàng đợi: `x` huỷ/xoá · `r` thử lại · `o` mở file · `c` dọn mục xong.
