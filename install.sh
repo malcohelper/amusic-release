@@ -22,12 +22,15 @@ say "tải bản mới nhất từ $REPO…"
 mkdir -p "$DEST"
 # Tải mọi asset .tar.gz của release mới nhất rồi giải nén vào $DEST.
 api="https://api.github.com/repos/$REPO/releases/latest"
-urls=$(curl -fsSL "$api" | grep -o 'https://[^"]*\.tar\.gz' || true)
+urls=$(curl -fsSL "$api" | grep -oE 'https://[^"]*\.(tgz|tar\.gz)' || true)
 [[ -n "$urls" ]] || die "không tìm thấy asset release. Kiểm tra: https://github.com/$REPO/releases"
 for u in ${(f)urls}; do
   say "  ↓ ${u:t}"
   curl -fL# "$u" | tar -xzf - -C "$DEST"
 done
+
+# Seed config.yaml từ template nếu chưa có
+[[ -f "$DEST/amdl/config.yaml" ]] || cp "$DEST/amdl/config.yaml.example" "$DEST/amdl/config.yaml" 2>/dev/null || true
 
 # Lệnh amusic
 mkdir -p "$BINDIR"
