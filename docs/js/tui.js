@@ -68,9 +68,8 @@ const k = (key, desc) => cat(B(key, C.sub), sp(1), D(desc));
 
 // ── fixed chrome ───────────────────────────────────────────────────────
 function header(st) {
-  const left = cat(G('◉', 1), sp(1), B('amusic'), D('  ·  Apple Music downloader'));
-  let right = cat(S('●', C.green), sp(1), Sub('sẵn sàng · vn'));
-  if (st.flac !== false) right = cat(right, D('  ·  → FLAC'));
+  const left = cat(G('⢎⡱', 1), sp(1), B('amusic'));
+  const right = cat(S('●', C.green), sp(1), B('VN'), D(' · '), B(st.flac !== false ? 'FLAC' : 'ALAC', C.red));
   return [spread(left, right, W)];
 }
 

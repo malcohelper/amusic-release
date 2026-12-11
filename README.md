@@ -63,8 +63,9 @@ trên máy bạn, không gửi đi đâu khác.
   ghi chú của Apple Music, chất lượng thật (vd 24-bit/96 kHz Hi-Res, có Atmos
   không) kèm **dung lượng ước tính**, bao nhiêu bài có lời (lời đồng bộ). Dòng
   `▸` dưới danh sách là chi tiết bài đang chọn: chất lượng, dung lượng, người sáng tác.
-- **Nghe thử 30 giây:** `p` trong danh sách bài của album, `ctrl+n` trên một bài
-  hát trong kết quả tìm; bấm lại để dừng.
+- **Nghe thử 1:30 với player mini:** `p` trong danh sách bài của album để nghe /
+  tạm dừng / nghe tiếp, `←→` tua, `s` tắt. Ở kết quả tìm là `ctrl+n`,
+  `shift+←→` và `ctrl+x`. Hết bài tự qua bài kế, sóng nhạc nhảy theo bài.
 - **Phiên bản khác** (Deluxe, Remaster…): bấm `v` khi đang mở album.
 - **✓ Đã có trên máy:** kết quả tìm và danh sách bài đánh dấu `✓ FLAC`,
   `✓ 5/21 FLAC`… cho những gì đã nằm trong thư mục nhạc. Bảng chọn chất lượng
