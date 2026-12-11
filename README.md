@@ -81,12 +81,27 @@ trên máy bạn, không gửi đi đâu khác.
   bằng Finder; `ctrl+r` về mặc định. Bên trong sẽ có `AM-Lossless`, `AM-Atmos`, `AM-AAC`.
 - `ctrl+p` mở **Cài đặt**: FLAC/ALAC, Hi-Res tối đa, tên file, thư mục theo nghệ sĩ,
   lời bài hát, ảnh bìa, thông báo… `←→`/`space` đổi, lưu ngay.
+- **Theo dõi nghệ sĩ / playlist:** `ctrl+b` trên một nghệ sĩ (hoặc khi đang mở
+  album của họ, hay ở bảng chọn chất lượng của playlist) để theo dõi. amusic tự
+  kiểm tra mỗi 6 giờ khi đang mở và báo khi có album/bài mới. `ctrl+g` xem danh
+  sách: `enter` mở/tải bản mới, `a` bật **tự tải**, `x` bỏ theo dõi. Mục
+  **Gợi ý từ thư viện của bạn** đề xuất những nghệ sĩ bạn có nhiều album nhất
+  trên máy — `enter` để theo dõi, `x` để không gợi ý người đó nữa.
+- **Google Drive:** `ctrl+p` → bật **Google Drive** và đăng nhập trên trình duyệt.
+  amusic chỉ thấy các file/thư mục do chính nó tạo, không đụng phần còn lại của
+  Drive.
+  - **Tự upload lên Drive khi tải xong**, hoặc upload tay: `ctrl+t` rồi `g` trên một mục.
+  - **Upload cả thư viện lên Drive:** đưa nhạc đã có trên máy lên, giữ thư mục
+    Nghệ sĩ/Album; bài đã có trên Drive được bỏ qua.
+  - **Thư mục trên Drive:** `enter` để xem, `s` chọn nơi lưu, `n` thư mục mới,
+    `d` xoá (vào Thùng rác của Drive).
+  - Tắt app giữa chừng hay mất đăng nhập Drive thì lần sau amusic upload tiếp.
 - `ctrl+o` mở thư mục nhạc · `ctrl+c` thoát.
 - **Tắt app giữa chừng không mất hàng đợi:** lần mở sau amusic hỏi tải tiếp
   (`y`) hay bỏ (`n`); bài đã tải xong được bỏ qua.
 - Khi có bản mới, góc trên hiện `⬆ vX` — bấm `ctrl+u` để xem **có gì mới**, rồi `u` để cập nhật (app tự mở lại). Sau khi cập nhật, app cho xem lại ghi chú của bản mới một lần. Đang dùng bản mới nhất thì `ctrl+u` cho xem có gì trong bản hiện tại.
 
-Phím trong hàng đợi: `x` huỷ/xoá · `r` thử lại · `o` mở file · `c` dọn mục xong.
+Phím trong hàng đợi: `x` huỷ/xoá · `r` thử lại · `o` mở file · `g` upload lên Drive · `c` dọn mục xong.
 
 ## Mẹo
 
